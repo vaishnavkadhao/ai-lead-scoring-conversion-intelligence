@@ -9,6 +9,10 @@
 
 **🔗 Live demo:** https://ai-lead-scoring-conversion-intelligence-6hbdet9neqq3q84jtayql6.streamlit.app
 
+## Live App Preview
+
+![Lead Scoring Dashboard Demo](https://github.com/user-attachments/assets/bb0e8265-74ca-4546-bda5-be18233b1b86)
+
 ---
 
 ## The problem it solves
