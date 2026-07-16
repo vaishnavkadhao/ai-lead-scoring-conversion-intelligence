@@ -7,7 +7,9 @@
 
 > A **transparent machine-learning model** that scores marketing leads by their likelihood to convert, ranks them **Hot / Warm / Cold**, explains *why* each lead scores the way it does, and recommends a next-best action — all in an interactive Streamlit dashboard.
 
-**🔗 Live demo:** https://ai-lead-scoring-conversion-intelligence-6hbdet9neqq3q84jtayql6.streamlit.app
+**🔗 Live demo:** https://ai-lead-scoring.streamlit.app/
+
+> If the Streamlit app has gone to sleep, click the wake-up button once and wait for it to load.
 
 ---
 
